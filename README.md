@@ -25,7 +25,12 @@ This project presents an interactive HR Analysis Dashboard developed using Micro
 - hr analysis.pbix
 
 ## Key Insights
-This dashboard helps visualize employee demographics, job roles, country-wise distribution and business unit information.
+
+- Total workforce consists of 1,000 employees.
+- Female employees account for 51.5% (515 employees).
+- Male employees account for 48.5% (485 employees).
+- The dashboard provides country-wise employee distribution.
+- Employee distribution can be analyzed by age, job title and business unit.
 
 ## Conclusion
 This project demonstrates data visualization and HR data analysis using Microsoft Power BI.
