@@ -18,7 +18,8 @@ This project presents an interactive HR Analysis Dashboard developed using Micro
 - Interactive Filters
 
 ## Dashboard Preview
-Coming Soon!
+
+![HR Analysis Dashboard](HR%20Analysis%20Dashboard.png)
 
 ## Project File
 - hr analysis.pbix
