@@ -19,7 +19,7 @@ This project presents an interactive HR Analysis Dashboard developed using Micro
 
 ## Dashboard Preview
 
-![HR Analysis Dashboard](HR%20Analysis%20Dashboard.png)
+![HR Analysis Dashboard](HR_Dashboard.png)
 
 ## Project File
 - hr analysis.pbix
